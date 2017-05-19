@@ -1,5 +1,3 @@
-# Commit Validation
-
 Commit messages are used by `semantic-realease` to determine how to appropraitely bump version numbers for every push.
 
 Commit messages are required to be in a specific format:  
