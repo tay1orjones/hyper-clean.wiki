@@ -1,8 +1,8 @@
-Commit messages are used by `semantic-realease` to determine how to appropraitely bump version numbers for every push.
-
-Commit messages are required to be in a specific format:  
+Commit messages are required to be in this format:  
 
 #### `:emoji_tag: short descriptive message, close #45`
+
+Commit messages are used by `semantic-realease` to determine how to appropraitely bump version numbers for every push.
 
 Every aspect is required, except for the `close` delimiter which is optional.
 
